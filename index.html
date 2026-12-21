@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Organize chat links in the sidebars of ChatGPT, Claude and Gemini. Search by title, folder or tag in a local Chrome library."
+    />
+    <title>AI chat folders for Chrome | ChatAisle</title>
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <header class="wrap">
+      <a class="logo" href="index.html"
+        ><img src="assets/mark.svg" alt="" width="34" height="34" />ChatAisle</a
+      >
+      <nav aria-label="Main">
+        <a href="index.html#tour">How it works</a
+        ><a href="privacy.html">Privacy</a><a href="support.html">Support</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap">
+        <div>
+          <div class="kicker"><i></i> Chrome extension</div>
+          <h1>Every conversation.<br /><em>In its place.</em></h1>
+          <p>
+            Keep ChatGPT, Claude and Gemini organized in their own sidebars.
+            ChatAisle saves titles and links as you open chats and files them in
+            local folders.
+          </p>
+          <div class="actions">
+            <a class="button" id="primary" href="#tour"
+              >Explore the sidebar <span aria-hidden="true">↓</span></a
+            ><a href="support.html#start">Quick start</a>
+          </div>
+        </div>
+        <div class="art">
+          <img
+            src="assets/folder.svg"
+            width="560"
+            height="450"
+            alt="Two conversation cards tucked into a mint folder"
+          />
+        </div>
+      </section>
+      <section id="tour">
+        <div class="wrap">
+          <div class="kicker">Product tour</div>
+          <h2>A library for each site.</h2>
+          <div class="tour">
+            <div class="steps">
+              <button type="button" aria-pressed="true" data-view="folders">
+                <span>01</span>Folders<b aria-hidden="true">↗</b></button
+              ><button type="button" aria-pressed="false" data-view="search">
+                <span>02</span>Search<b aria-hidden="true">↗</b></button
+              ><button type="button" aria-pressed="false" data-view="favorites">
+                <span>03</span>Favorites<b aria-hidden="true">↗</b></button
+              ><button type="button" aria-pressed="false" data-view="rules">
+                <span>04</span>Rules<b aria-hidden="true">↗</b></button
+              ><button type="button" aria-pressed="false" data-view="popup">
+                <span>05</span>Privacy<b aria-hidden="true">↗</b>
+              </button>
+            </div>
+            <div class="viewer" aria-live="polite">
+              <article id="folders">
+                <div class="visual">
+                  <img
+                    src="assets/folders.png"
+                    alt="ChatAisle sidebar with Work expanded into IT Operations and Certifications"
+                  />
+                </div>
+                <div>
+                  <h3>Open a chat. Find it here later.</h3>
+                  <p>
+                    ChatAisle automatically saves the title and link when you
+                    open a supported chat. It suggests a home based on the title
+                    and your rules, and files clear matches. Drag a chat to move
+                    it. Your choice takes priority.
+                  </p>
+                </div>
+              </article>
+              <article id="search" hidden>
+                <div class="visual">
+                  <img
+                    src="assets/search.png"
+                    alt="Two results for Azure with folder paths and tags"
+                  />
+                </div>
+                <div>
+                  <h3>Find the thread you remember.</h3>
+                  <p>
+                    Search a word in the title, a tag or the folder name. Filter
+                    by the last time you opened the conversation. Choose a
+                    result to return to the original site.
+                  </p>
+                </div>
+              </article>
+              <article id="favorites" hidden>
+                <div class="visual">
+                  <img
+                    src="assets/favorites.png"
+                    alt="Three starred conversations in a dark sidebar"
+                  />
+                </div>
+                <div>
+                  <h3>Keep a short list.</h3>
+                  <p>
+                    Star a chat or an entire folder from its menu. Favorites
+                    gives you a shortcut while keeping the original folder
+                    structure intact.
+                  </p>
+                </div>
+              </article>
+              <article id="rules" hidden>
+                <div class="visual">
+                  <img
+                    src="assets/rules.png"
+                    alt="Title rules for work, design and finance"
+                  />
+                </div>
+                <div>
+                  <h3>Decide what goes where.</h3>
+                  <p>
+                    Create a folder, then open Categorization rules in settings.
+                    A title containing “portfolio” can go straight to Design
+                    Projects. Run Sort Uncategorized chats to revisit older
+                    unfiled titles.
+                  </p>
+                </div>
+              </article>
+              <article id="popup" hidden>
+                <div class="visual">
+                  <img
+                    src="assets/popup.png"
+                    alt="Extension controls for the current platform"
+                  />
+                </div>
+                <div>
+                  <h3>Choose when to pause.</h3>
+                  <p>
+                    Open the toolbar menu and switch off Enable ChatAisle to
+                    stop recording visits on that site. Turning off Automatic
+                    organization alone only pauses sorting.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap privacy">
+        <div>
+          <div class="kicker">Local by design</div>
+          <h2>Your browser holds<br />the library.</h2>
+        </div>
+        <div>
+          <p>
+            Search titles, folders and tags on your device. ChatAisle doesn’t
+            index conversation transcripts or send your library to a server. You
+            don’t need a ChatAisle account.
+          </p>
+          <a href="privacy.html">Read the privacy policy →</a>
+        </div>
+      </section>
+      <script src="tour.js"></script>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="bar">
+          <a class="logo" href="index.html"
+            ><img
+              src="assets/mark.svg"
+              alt=""
+              width="34"
+              height="34"
+            />ChatAisle</a
+          >
+          <nav aria-label="Footer">
+            <a href="index.html#tour">How it works</a
+            ><a href="privacy.html">Privacy</a
+            ><a href="support.html">Support</a>
+          </nav>
+        </div>
+        <p>
+          ChatAisle is an independent Chrome extension. It is not affiliated
+          with or endorsed by OpenAI, Anthropic or Google.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

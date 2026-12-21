@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="How ChatAisle stores chat titles and links, what remains on your device and how to delete or export your library."
+    />
+    <title>Privacy policy | ChatAisle</title>
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <header class="wrap">
+      <a class="logo" href="index.html"
+        ><img src="assets/mark.svg" alt="" width="34" height="34" />ChatAisle</a
+      >
+      <nav aria-label="Main">
+        <a href="index.html#tour">How it works</a
+        ><a href="privacy.html">Privacy</a><a href="support.html">Support</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="doc">
+        <div class="kicker">ChatAisle · Chrome extension</div>
+        <h1>Privacy policy</h1>
+        <p class="date">Applies to ChatAisle 4.3.1 · December 2026</p>
+        <p class="lead">
+          ChatAisle organizes conversation links on your device. The extension
+          has no ChatAisle account, analytics service or remote library server.
+        </p>
+        <h2>What the extension handles</h2>
+        <p>
+          When enabled, ChatAisle reads the current page address and title on
+          chatgpt.com, claude.ai and gemini.google.com. It checks sidebar links
+          and their labels to identify the open conversation, and inspects
+          navigation structure and theme information to display its controls. It
+          can record supported visits even if the sidebar is closed or
+          unavailable.
+        </p>
+        <p>
+          The extension stores conversation identifiers, canonical links,
+          display titles, visit and creation times, platform and any supported
+          account slot, folder structure, favorites, tags, sorting rules,
+          settings and removed entries. Imported backups may also contain notes
+          and archive flags. Titles or tags may contain sensitive information.
+          The extension does not collect conversation transcripts, passwords,
+          cookies or authentication tokens.
+        </p>
+        <h2>How information is used</h2>
+        <p>
+          ChatAisle uses this information to organize, search and reopen your
+          conversations, avoid duplicates, remember preferences and restore
+          removed items. It matches words in titles, tags and folder names and
+          can learn from repeated manual moves within a library. Processing runs
+          locally. No external AI service receives this information.
+        </p>
+        <p>
+          ChatAisle does not sell user data, use it for advertising or credit
+          decisions, transfer it for unrelated purposes, or train a general AI
+          model. Its use and transfer of information received from Google APIs
+          adheres to the
+          <a
+            href="https://developer.chrome.com/docs/webstore/program-policies/limited-use"
+            >Chrome Web Store User Data Policy, including the Limited Use
+            requirements</a
+          >.
+        </p>
+        <h2>Storage and access</h2>
+        <p>
+          Version 4.3.1 encrypts library records using AES-GCM before writing
+          them to Chrome’s local extension storage. The non-exportable key stays
+          in the same profile in IndexedDB. Storage identifiers can indicate the
+          platform and account slot. Older compatible local libraries in the
+          same installation are converted when opened. This protection does not
+          prevent access through an unlocked profile. A host site may be able to
+          read information rendered in its sidebar.
+        </p>
+        <p>
+          Libraries are separated by site and, when available, a numbered Gemini
+          URL slot. Slots can change. People signed in to different accounts on
+          the same site and Chrome profile may see the same library. Use
+          separate browser profiles for separation. Incognito access is
+          disabled.
+        </p>
+        <h2>Sharing and exports</h2>
+        <p>
+          The extension does not send your library to the developer or a
+          third-party server. Opening a link navigates to the original service
+          under its own privacy policy. Copying a link puts it on your system
+          clipboard. Export creates an
+          <strong>unencrypted JSON file</strong> that can include removed
+          records and imported notes. Protect or delete exported files yourself.
+          Import reads a file you choose and replaces the matching library after
+          confirmation.
+        </p>
+        <h2>Retention and deletion</h2>
+        <p>
+          Local data stays in your profile until you replace it, clear it or
+          remove the extension. Removing a conversation from ChatAisle keeps a
+          recovery record and prevents automatic re-addition. It does not delete
+          the original conversation. Deleting a conversation on the original
+          service does not automatically remove the local reference.
+        </p>
+        <p>
+          Use Settings → Clear ChatAisle data on each site or slot to reset that
+          library. This resets preferences, so new visits can be recorded again.
+          Switch off Enable ChatAisle for the site to pause capture, or disable
+          the extension in Chrome for all sites. Turning off automatic
+          organization alone only pauses sorting. We cannot recover a lost local
+          key or library.
+        </p>
+        <h2>Website and support</h2>
+        <p>
+          This site contains no analytics scripts or tracking cookies. Its
+          hosting provider may process ordinary request information, including
+          IP addresses and browser headers, for delivery and security. If you
+          email support, your address and message are handled through email to
+          answer your request. Please avoid sending private chat information.
+          You may request deletion of support correspondence.
+        </p>
+        <h2>Questions or policy changes</h2>
+        <p>
+          Contact ChatAisle support at
+          <a href="mailto:bhanuvenkatch5@gmail.com">bhanuvenkatch5@gmail.com</a
+          >. Updates to this policy will appear here with a revised version
+          date.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="bar">
+          <a class="logo" href="index.html"
+            ><img
+              src="assets/mark.svg"
+              alt=""
+              width="34"
+              height="34"
+            />ChatAisle</a
+          >
+          <nav aria-label="Footer">
+            <a href="index.html#tour">How it works</a
+            ><a href="privacy.html">Privacy</a
+            ><a href="support.html">Support</a>
+          </nav>
+        </div>
+        <p>
+          ChatAisle is an independent Chrome extension. It is not affiliated
+          with or endorsed by OpenAI, Anthropic or Google.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
